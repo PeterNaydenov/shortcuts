@@ -40,7 +40,7 @@
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-terser": "^1.0.0",
     "@testing-library/dom": "^10.4.2",
-    "@testing-library/user-event": "^14.6.7",
+    "@testing-library/user-event": "^14.6.15",
     "@vitejs/plugin-react": "^6.1.2",
     "@vitest/browser": "^5.1.2",
     "@vitest/browser-playwright": "^5.1.2",
