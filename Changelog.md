@@ -1,7 +1,8 @@
 ## Release History
 
 
-
+### 4.2.1 ( 2026-12-22)
+- [x] Dependency update. @peter.naydenov/notice - v.2.6.2
 
 
 
