@@ -240,7 +240,10 @@ function main ( options = {} ) {
 
 
 export * from './types.js'
-export { main as shortcuts }
+export { 
+      main as shortcuts,
+      notice
+    }
 export { 
             pluginKey
           , pluginClick
