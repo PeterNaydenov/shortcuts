@@ -1,6 +1,16 @@
 ## Release History
 
 
+
+### 4.2.2 (2026-12-26)
+- [x] Dependency update.@peter.naydenov/notice - v.2.6.3;
+- [x] Dev dependency update. Typescript - v.7.1.2;
+- [x] Export dependencies from @peter.naydenov stack. Notice;
+- [x] New build;
+- [x] File README-v.2.x.x.md was removed;
+
+
+
 ### 4.2.1 ( 2026-12-22)
 - [x] Dependency update. @peter.naydenov/notice - v.2.6.2
 
