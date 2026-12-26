@@ -7,6 +7,15 @@
   "main": "./src/main.js",
   "types": "./dist/main.d.ts",
   "type": "module",
+  "files": [
+    "dist",
+    "src",
+    "skills",
+    "API.md",
+    "Changelog.md",
+    "Migration.guide.md",
+    "how-to-create-a-plugin.md"
+  ],
   "exports": {
     ".": {
       "types": "./dist/main.d.ts",
