@@ -35,7 +35,7 @@
     "@peter.naydenov/notice": "^2.6.2"
   },
   "devDependencies": {
-    "@peter.naydenov/visual-controller-for-react": "^4.0.3",
+    "@peter.naydenov/visual-controller-for-react": "^4.0.4",
     "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-node-resolve": "^16.1.0",
     "@rollup/plugin-terser": "^1.1.0",
